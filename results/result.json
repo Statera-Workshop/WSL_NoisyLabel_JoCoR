@@ -1,0 +1,17 @@
+{
+ "name": "wslb_jocor",
+ "group": "WSL_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above cross entropy on the noisy labels",
+ "metric": "clean test top-1 (36 classes)",
+ "value": 0.8458,
+ "chance": 0.8044,
+ "first10_loss": 0.77714,
+ "last10_loss": 0.17355,
+ "gpu_h": 0.029,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-26 06:46",
+ "notes": "JoCoR (Wei et al. 2020): joint loss (1 - 0.85)(CE1 + CE2) + 0.85 symmetric KL between the two networks, both networks updated on the same small-loss samples (forget rate 0.4); actual label noise 0.391; 4000 steps; seed 777"
+}
